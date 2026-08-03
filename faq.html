@@ -60,13 +60,14 @@
   </section>
 
   <section style="background:#F6F8FB; padding:56px 24px; text-align:center;">
-    <a href="contato.html" style="display:inline-block; padding:15px 28px; border-radius:12px; background:#10C2BA; color:white; font-weight:700; font-size:15.5px; box-shadow:0 10px 24px -8px #10C2BA;">Fale com a gente</a>
+    <p style="margin:0 auto 20px; max-width:560px; font-size:16px; line-height:1.6; color:#3C4A5C; font-weight:600;">Ainda ficou com alguma dúvida sobre a Garantia de Receita? Fale com a nossa equipe, sem compromisso.</p>
+    <a href="contato.html" style="display:inline-block; padding:15px 28px; border-radius:12px; background:#10C2BA; color:white; font-weight:700; font-size:15.5px; box-shadow:0 10px 24px -8px #10C2BA;">Fale com a Gente</a>
   </section>
 
   <footer id="contato" style="background:#01213F; padding:48px 24px 28px; color:#B9C6DC;">
     <div style="max-width:1280px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:32px;">
       <div style="display:flex; flex-direction:column; gap:10px;">
-        <img src="uploads/ars-logo-branco.png" alt="ARS Garantidora" style="height:34px; width:auto;" />
+        <img src="uploads/ars-logo-branco.png" alt="ARS Garantidora" style="width:145px; height:64px;" />
         <p style="margin:0; font-size:13.5px; line-height:1.6;">Garantia de Receita Condominial em Curitiba-PR.</p>
       </div>
       <div style="display:flex; flex-direction:column; gap:8px; font-size:13.5px;">
@@ -104,6 +105,13 @@ class Component extends DCLogic {
     { question: 'Isso substitui a administradora?', answer: 'Não. A ARS trabalha em conjunto com a administradora, focando na garantia de receita e na gestão da cobrança.' },
     { question: 'Existe fidelidade contratual?', answer: 'As condições de contrato são definidas caso a caso — nossa equipe explica tudo antes da assinatura.' },
     { question: 'Quais documentos são necessários para contratar?', answer: 'Poucos documentos básicos do condomínio. Nossa equipe orienta todo o processo na proposta.' },
+    { question: 'A Garantia de Receita tem um custo alto?', answer: 'O investimento é calculado com base no histórico de inadimplência e no porte do condomínio, por isso cada proposta é personalizada. O ponto de comparação certo não é o custo isolado, mas o que o condomínio deixa de perder hoje com caixa instável e obras adiadas.' },
+    { question: 'Meu condomínio tem baixa inadimplência, ainda vale a pena contratar?', answer: 'Mesmo uma inadimplência baixa pode gerar oscilação de caixa em meses pontuais, como perto do IPTU. A garantia elimina essa variação, dando previsibilidade total independentemente do índice atual.' },
+    { question: 'Já temos uma empresa de cobrança ou assessoria jurídica, a garantia ainda faz sentido?', answer: 'A cobrança jurídica atua depois que o problema já afetou o caixa. A Garantia de Receita age antes: o condomínio recebe o valor previsto no mês, independentemente de quando a cobrança judicial for concluída.' },
+    { question: 'Vou realmente receber o valor mesmo com condôminos inadimplentes?', answer: 'Sim. O repasse de 100% da receita prevista é a base do serviço, não uma promessa condicional. A ARS assume o risco da inadimplência sem que isso afete o valor recebido pelo condomínio.' },
+    { question: 'A cobrança da ARS pode gerar constrangimento para o morador?', answer: 'Não é esse o objetivo nem o método usado. A negociação com condôminos inadimplentes é conduzida de forma humanizada, priorizando o diálogo antes de qualquer medida mais formal.' },
+    { question: 'Quanto tempo leva para a garantia começar a funcionar?', answer: 'O prazo varia conforme a análise do histórico financeiro do condomínio e a assinatura do contrato. ⚠ a confirmar com o cliente: prazo médio real.' },
+    { question: 'A ARS atende condomínios de qualquer porte?', answer: 'O serviço tende a gerar mais retorno para condomínios com receita acima de R$ 10 mil por mês e mais de 10 unidades, mas cada caso pode ser avaliado individualmente.' },
   ];
 
   renderVals() {
