@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="icon" href="uploads/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; background: #FFFFFF; font-family: 'Inter', Helvetica, Arial, sans-serif; }
+    a { color: #023668; text-decoration: none; }
+    a:hover { color: #FF8A3D; }
+    ::selection { background: #FF8A3D; color: white; }
+  </style>
+</helmet>
+
+<div style="width:100%; overflow-x:hidden; background:#FFFFFF; color:#1B2733;">
+
+  <!-- HEADER -->
+  <header style="position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.96); backdrop-filter:blur(6px); border-bottom:1px solid #E7ECF3;">
+    <div style="max-width:1280px; margin:0 auto; padding:14px 24px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <img src="uploads/logo-site.png" alt="ARS Garantidora" style="height: 79px; width: 177px">
+      </div>
+      <nav style="display:flex; align-items:center; gap:22px; flex-wrap:wrap; font-size:14.5px; font-weight:500; color:#3C4A5C;">
+        <a href="quem-somos.html">Quem Somos</a>
+        <a href="como-funciona.html">Como Funciona</a>
+        <a href="beneficios.html">Benefícios</a>
+        <a href="diferenciais.html">Diferenciais</a>
+        <a href="faq.html">FAQ</a>
+        <a href="blog.html">Blog</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <a href="#area-condomino" style="padding:9px 16px; border-radius:999px; border:1.5px solid #C7D2E0; font-size:13.5px; font-weight:600; color:#023668; white-space:nowrap;">Área do Condômino</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section style="max-width:1280px; margin:0 auto; padding:72px 24px 64px; display:grid; grid-template-columns:minmax(280px,1fr) minmax(300px,0.9fr); gap:48px; align-items:center;">
+    <div style="display:flex; flex-direction:column; gap:22px; min-width:280px;">
+      <span style="display:inline-flex; align-self:flex-start; padding:6px 14px; border-radius:999px; background:#EBF1FA; color:#023668; font-size:13px; font-weight:700;">Garantia de Receita Condominial · Curitiba-PR</span>
+      <h1 style="margin: 0; font-size: clamp(32px,4.2vw,52px); line-height: 1.08; font-weight: 800; color: #023668; letter-spacing: -0.01em; font-style: normal">Seu condomínio recebe 100% da receita. <br>Todo mês.</h1><h1 style="margin: 0; font-size: clamp(28px,4.2vw,52px); line-height: 1.08; font-weight: 800; color: #023668; letter-spacing: -0.01em; font-style: italic">Mesmo com inadimplência.</h1>
+      <p style="margin:0; font-size:17px; line-height:1.55; color:#54617A; max-width:520px;">Garantia de Receita Condominial com atendimento humano e negociação responsável da inadimplência.</p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap; margin-top:8px;">
+        <a href="solicitar-proposta.html" style="padding:15px 28px; border-radius:12px; background:{{ accentColor }}; color:white; font-weight:700; font-size:15.5px; box-shadow:0 10px 24px -8px {{ accentColor }};">Solicitar Proposta</a>
+        <a href="https://wa.me/5541998631300" style="padding:15px 28px; border-radius:12px; border:1.5px solid #C7D2E0; color:#023668; font-weight:700; font-size:15.5px; display:inline-flex; align-items:center; gap:8px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="#023668"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.3.4-.4.1-.1.2-.3.2-.4.1-.2 0-.3 0-.4-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9 0 1.1.8 2.2.9 2.4.1.2 1.6 2.5 3.9 3.5.5.2 1 .4 1.3.5.5.2 1 .1 1.4.1.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.5-.3z"></path></svg>Fale pelo WhatsApp</a>
+      </div>
+    </div>
+    <div style="position:relative; border-radius:24px; overflow:hidden; aspect-ratio:4/3; background:repeating-linear-gradient(135deg,#EAF0F8 0px,#EAF0F8 14px,#DCE6F2 14px,#DCE6F2 28px); display:flex; align-items:center; justify-content:center; box-shadow:0 20px 50px -20px rgba(31,56,100,0.35);">
+      <span style="font-family:monospace; font-size:13px; color:#5E7196; background:rgba(255,255,255,0.85); padding:8px 14px; border-radius:8px;">foto: fachada de prédio moderno</span>
+    </div>
+  </section>
+
+  <!-- QUEM SOMOS -->
+  <section id="quem-somos" style="max-width:1280px; margin:0 auto; padding:56px 24px; display:grid; grid-template-columns:minmax(260px,0.8fr) minmax(280px,1.2fr); gap:40px; align-items:center;">
+    <div style="border-radius:20px; overflow:hidden; aspect-ratio:5/4; background:repeating-linear-gradient(135deg,#F1F4F8 0px,#F1F4F8 14px,#E4E9F0 14px,#E4E9F0 28px); display:flex; align-items:center; justify-content:center;">
+      <span style="font-family:monospace; font-size:12.5px; color:#5E7196; background:rgba(255,255,255,0.85); padding:6px 12px; border-radius:8px;">foto: síndico atendendo</span>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:14px;">
+      <span style="font-size:13px; font-weight:700; color:#0095EB; text-transform:uppercase; letter-spacing:0.06em;">Quem Somos</span>
+      <h2 style="margin:0; font-size:clamp(24px,2.6vw,32px); font-weight:800; color:#023668;">Mais de 20 anos cuidando da receita dos condomínios de Curitiba</h2>
+      <p style="margin:0; font-size:16px; line-height:1.6; color:#54617A; max-width:480px;">Somos uma garantidora local que assume a gestão da inadimplência de forma técnica e humanizada, para que o condomínio nunca fique sem o dinheiro que precisa.</p>
+      <a href="quem-somos.html" style="font-weight:700; font-size:14.5px; margin-top:4px;">Conheça nossa história →</a>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona" style="background:#F6F8FB; padding:64px 24px;">
+    <div style="max-width:1280px; margin:0 auto; display:flex; flex-direction:column; gap:36px;">
+      <div style="max-width:560px;">
+        <span style="font-size:13px; font-weight:700; color:#0095EB; text-transform:uppercase; letter-spacing:0.06em;">Como Funciona</span>
+        <h2 style="margin:8px 0 0; font-size:clamp(24px,2.6vw,32px); font-weight:800; color:#023668;">Simples, do contrato ao repasse</h2>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px;">
+        <sc-for list="{{ steps }}" as="step" hint-placeholder-count="4">
+          <div style="background:white; border-radius:18px; padding:26px 22px; box-shadow:0 8px 24px -16px rgba(31,56,100,0.25); display:flex; flex-direction:column; gap:12px;">
+            <div style="width:40px; height:40px; border-radius:12px; background:#EBF1FA; color:#023668; font-weight:800; font-size:16px; display:flex; align-items:center; justify-content:center;">{{ step.n }}</div>
+            <h3 style="margin:0; font-size:16.5px; font-weight:700; color:#023668;">{{ step.title }}</h3>
+            <p style="margin:0; font-size:14.5px; line-height:1.5; color:#5E6C82;">{{ step.text }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section id="beneficios" style="max-width:1280px; margin:0 auto; padding:64px 24px; display:flex; flex-direction:column; gap:36px;">
+    <div style="max-width:560px;">
+      <span style="font-size:13px; font-weight:700; color:#0095EB; text-transform:uppercase; letter-spacing:0.06em;">Benefícios da Garantia de Receita</span>
+      <h2 style="margin:8px 0 0; font-size:clamp(24px,2.6vw,32px); font-weight:800; color:#023668;">O que muda para o condomínio</h2>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:24px;">
+      <sc-for list="{{ benefits }}" as="b" hint-placeholder-count="5">
+        <div style="display:flex; flex-direction:column; gap:10px; align-items:flex-start;">
+          <div style="width:44px; height:44px; border-radius:50%; border:2px solid {{ accentColor }}; display:flex; align-items:center; justify-content:center; color:{{ accentColor }}; font-weight:800; font-size:16px;">✓</div>
+          <p style="margin:0; font-size:14.5px; line-height:1.45; color:#3C4A5C; font-weight:600;">{{ b }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section id="diferenciais" style="background:#023668; padding:64px 24px;">
+    <div style="max-width:1280px; margin:0 auto; display:flex; flex-direction:column; gap:36px;">
+      <div style="max-width:560px;">
+        <span style="font-size:13px; font-weight:700; color:#0095EB; text-transform:uppercase; letter-spacing:0.06em;">Diferenciais da ARS</span>
+        <h2 style="margin:8px 0 0; font-size:clamp(24px,2.6vw,32px); font-weight:800; color:white;">Por que condomínios escolhem a ARS</h2>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px;">
+        <sc-for list="{{ diferenciais }}" as="d" hint-placeholder-count="4">
+          <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); border-radius:18px; padding:26px 22px; display:flex; flex-direction:column; gap:10px;">
+            <h3 style="margin:0; font-size:16.5px; font-weight:700; color:white;">{{ d.title }}</h3>
+            <p style="margin:0; font-size:14px; line-height:1.5; color:#B9C6DC;">{{ d.text }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROVA SOCIAL -->
+  <section style="max-width:1280px; margin:0 auto; padding:64px 24px; display:flex; flex-direction:column; gap:20px; align-items:center; text-align:center;">
+    <span style="font-size:13px; font-weight:700; color:#0095EB; text-transform:uppercase; letter-spacing:0.06em;">Números ARS</span>
+    <div style="display:flex; gap:40px; flex-wrap:wrap; justify-content:center; margin-top:6px;">
+      <sc-for list="{{ stats }}" as="s" hint-placeholder-count="3">
+        <div style="display:flex; flex-direction:column; gap:4px; min-width:150px;">
+          <span style="font-size:clamp(30px,4vw,44px); font-weight:800; color:#023668;">{{ s.value }}</span>
+          <span style="font-size:14px; color:#5E6C82; font-weight:600;">{{ s.label }}</span>
+        </div>
+      </sc-for>
+    </div>
+    <p style="margin-top:10px; font-size:12.5px; color:#94A2B8; font-family:monospace;">números ilustrativos — a confirmar com o cliente antes do lançamento</p>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section style="background:#F6F8FB; padding:64px 24px; border-top:1px solid #E1E7EF;">
+    <div style="max-width:1280px; margin:0 auto; display:flex; flex-direction:column; gap:36px;">
+      <div style="max-width:560px;">
+        <span style="font-size:13px; font-weight:700; color:#0095EB; text-transform:uppercase; letter-spacing:0.06em;">Depoimentos</span>
+        <h2 style="margin:8px 0 0; font-size:clamp(24px,2.6vw,32px); font-weight:800; color:#023668;">Quem já garante a receita com a ARS</h2>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px;">
+        <sc-for list="{{ testimonials }}" as="t" hint-placeholder-count="3">
+          <div style="background:white; border-radius:18px; padding:26px 24px; box-shadow:0 8px 24px -16px rgba(31,56,100,0.2); display:flex; flex-direction:column; gap:14px;">
+            <p style="margin:0; font-size:14.5px; line-height:1.55; color:#3C4A5C;">"{{ t.quote }}"</p>
+            <div style="display:flex; align-items:center; gap:10px; margin-top:4px;">
+              <div style="width:38px; height:38px; border-radius:50%; background:#EBF1FA; color:#023668; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;">{{ t.initials }}</div>
+              <div>
+                <div style="font-size:13.5px; font-weight:700; color:#023668;">{{ t.name }}</div>
+                <div style="font-size:12.5px; color:#8592A6;">{{ t.role }}</div>
+              </div>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="max-width:800px; margin:0 auto; padding:64px 24px; display:flex; flex-direction:column; gap:28px;">
+    <div style="text-align:center;">
+      <span style="font-size:13px; font-weight:700; color:#0095EB; text-transform:uppercase; letter-spacing:0.06em;">Perguntas Frequentes</span>
+      <h2 style="margin:8px 0 0; font-size:clamp(24px,2.6vw,32px); font-weight:800; color:#023668;">Tire suas dúvidas</h2>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:12px;">
+      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="3">
+        <div style="border:1px solid #E7ECF3; border-radius:14px; overflow:hidden;">
+          <div onClick="{{ f.onToggle }}" style="padding:18px 20px; display:flex; align-items:center; justify-content:space-between; gap:16px; cursor:pointer; background:white;">
+            <span style="font-size:15.5px; font-weight:700; color:#023668;">{{ f.question }}</span>
+            <span style="font-size:20px; font-weight:700; color:{{ accentColor }}; flex-shrink:0;">{{ f.symbol }}</span>
+          </div>
+          <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 20px 18px; font-size:14.5px; line-height:1.6; color:#5E6C82;">{{ f.answer }}</div>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- FORMULÁRIO -->
+  <section id="proposta" style="background:#023668; padding:64px 24px;">
+    <div style="max-width:640px; margin:0 auto; display:flex; flex-direction:column; gap:26px;">
+      <div style="text-align:center;">
+        <span style="font-size:13px; font-weight:700; color:#0095EB; text-transform:uppercase; letter-spacing:0.06em;">Solicitar Proposta</span>
+        <h2 style="margin:8px 0 0; font-size:clamp(24px,2.6vw,32px); font-weight:800; color:white;">Vamos garantir a receita do seu condomínio</h2>
+        <p style="margin:10px 0 0; font-size:14.5px; color:#B9C6DC;">Preencha e nossa equipe retorna em até 1 dia útil.</p>
+      </div>
+      <form onSubmit="{{ onSubmit }}" style="background:white; border-radius:20px; padding:28px; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; box-shadow:0 20px 50px -20px rgba(0,0,0,0.4);">
+        <input placeholder="Nome" style="grid-column:span 1; padding:13px 16px; border-radius:10px; border:1.5px solid #E1E7EF; font-size:14.5px; font-family:inherit;">
+        <input placeholder="E-mail" style="padding:13px 16px; border-radius:10px; border:1.5px solid #E1E7EF; font-size:14.5px; font-family:inherit;">
+        <input placeholder="Telefone / WhatsApp" style="padding:13px 16px; border-radius:10px; border:1.5px solid #E1E7EF; font-size:14.5px; font-family:inherit;">
+        <input placeholder="Nome do Condomínio" style="padding:13px 16px; border-radius:10px; border:1.5px solid #E1E7EF; font-size:14.5px; font-family:inherit;">
+        <input placeholder="Cidade" style="padding:13px 16px; border-radius:10px; border:1.5px solid #E1E7EF; font-size:14.5px; font-family:inherit;">
+        <input placeholder="Quantidade de Unidades" style="padding:13px 16px; border-radius:10px; border:1.5px solid #E1E7EF; font-size:14.5px; font-family:inherit;">
+        <button type="submit" style="grid-column:1 / -1; margin-top:6px; padding:15px; border-radius:10px; border:none; background:{{ accentColor }}; color:white; font-weight:700; font-size:15.5px; cursor:pointer;">Solicitar uma Proposta</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contato" style="background:#152B4D; padding:48px 24px 28px; color:#B9C6DC;">
+    <div style="max-width:1280px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:32px;">
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <img src="uploads/ars-logo-branco.png" alt="ARS Garantidora" style="width: 145px; height: 64px">
+        <p style="margin:0; font-size:13.5px; line-height:1.6;">Garantia de Receita Condominial em Curitiba-PR.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:8px; font-size:13.5px;">
+        <span style="font-weight:700; color:white; margin-bottom:4px;">Contato</span>
+        <span>(41) 99863-1300</span>
+        <span>contato@arsgarantidora.com.br</span>
+        <span>Curitiba, PR</span>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:8px; font-size:13.5px;">
+        <span style="font-weight:700; color:white; margin-bottom:4px;">Redes Sociais</span>
+        <div style="display:flex; gap:10px;">
+          <a href="#instagram" aria-label="Instagram" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B9C6DC" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.2" cy="6.8" r="1"></circle></svg></a>
+          <a href="#linkedin" aria-label="LinkedIn" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B9C6DC" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="3"></rect><line x1="7" y1="10" x2="7" y2="17"></line><circle cx="7" cy="6.6" r="0.4" fill="#B9C6DC"></circle><path d="M11 17v-4.5c0-1.5 1-2.5 2.5-2.5s2.5 1 2.5 2.5V17"></path></svg></a>
+        </div>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:8px; font-size:13.5px;">
+        <span style="font-weight:700; color:white; margin-bottom:4px;">Institucional</span>
+        <a href="blog.html" style="color:#B9C6DC;">Blog</a>
+        <a href="politica-de-privacidade.html" style="color:#B9C6DC;">Política de Privacidade</a>
+      </div>
+    </div>
+    <div style="max-width:1280px; margin:32px auto 0; padding-top:20px; border-top:1px solid rgba(255,255,255,0.1); font-size:12.5px; color:#7C8CA8;">© 2026 ARS Garantidora. Todos os direitos reservados.</div>
+  </footer>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;accentColor&quot;: {&quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#10C2BA&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;#10C2BA&quot;, &quot;#0095EB&quot;], &quot;section&quot;: &quot;Estilo&quot;}}">
+class Component extends DCLogic {
+  state = {
+    openFaq: 0,
+  };
+
+  steps = [
+    { n: 1, title: 'Contratação', text: 'Você contrata a garantia de receita, sem burocracia.' },
+    { n: 2, title: 'Repasse garantido', text: 'O valor previsto é repassado na data combinada, todo mês.' },
+    { n: 3, title: 'Gestão da inadimplência', text: 'A ARS negocia com moradores inadimplentes de forma humanizada.' },
+    { n: 4, title: 'Prestação de contas', text: 'Você acompanha tudo com transparência total.' },
+  ];
+
+  benefits = [
+    'Fluxo de caixa estável',
+    'Fundo de reserva preservado',
+    'Planejamento de obras com previsibilidade',
+    'Redução de conflitos entre moradores',
+    'Tranquilidade para o síndico',
+  ];
+
+  diferenciais = [
+    { title: '100% da receita', text: 'Repasse integral, mesmo com inadimplência.' },
+    { title: 'Atendimento personalizado', text: 'Um time próximo do síndico, sem robôs.' },
+    { title: 'Negociação humanizada', text: 'Cobrança respeitosa, nunca agressiva.' },
+    { title: 'App do condômino', text: 'Acesso integrado via Superlógica.' },
+  ];
+
+  stats = [
+    { value: '20+', label: 'anos de mercado' },
+    { value: 'X', label: 'condomínios atendidos' },
+    { value: 'R$ X', label: 'já repassados' },
+  ];
+
+  testimonials = [
+    { quote: 'Desde que contratamos a ARS, nunca mais tivemos surpresa no fluxo de caixa do condomínio.', name: 'Marta S.', role: 'Síndica, Curitiba', initials: 'MS' },
+    { quote: 'A negociação com inadimplentes ficou muito mais tranquila e profissional.', name: 'Carlos R.', role: 'Síndico profissional', initials: 'CR' },
+    { quote: 'Equipe atenciosa e prestação de contas sempre clara.', name: 'Administradora Vitta', role: 'Administradora de condomínios', initials: 'AV' },
+  ];
+
+  faqData = [
+    { question: 'O que é garantia de receita condominial?', answer: 'É um serviço em que a ARS assume o risco da inadimplência e repassa ao condomínio 100% da receita prevista, todos os meses.' },
+    { question: 'Isso substitui a administradora?', answer: 'Não. A ARS trabalha em conjunto com a administradora, focando na garantia de receita e na gestão da cobrança.' },
+    { question: 'Existe fidelidade contratual?', answer: 'As condições de contrato são definidas caso a caso — nossa equipe explica tudo antes da assinatura.' },
+  ];
+
+  renderVals() {
+    const accentColor = this.props.accentColor ?? '#10C2BA';
+    const faqs = this.faqData.map((f, i) => ({
+      ...f,
+      open: this.state.openFaq === i,
+      symbol: this.state.openFaq === i ? '–' : '+',
+      onToggle: () => this.setState(s => ({ openFaq: s.openFaq === i ? -1 : i })),
+    }));
+    return {
+      accentColor,
+      steps: this.steps,
+      benefits: this.benefits,
+      diferenciais: this.diferenciais,
+      stats: this.stats,
+      testimonials: this.testimonials,
+      faqs,
+      onSubmit: (e) => e.preventDefault(),
+    };
+  }
+}
+</script>
+</body>
+</html>
